@@ -1,25 +1,18 @@
 
-import { Link, Route, Routes } from 'react-router-dom'
-import Homepage from "./assets/homepage/homepage"
+import { Routes, Route } from 'react-router-dom'
 
+import Homepage from './assets/homepage/homepage'
+import Page from './assets/page/page'
+// import MovieWebsite from './assets/movie/movie'
+// import Footer from './assets/footer/footer'
+// import Nav from './assets/nav/nav'
 function App() {
   return (
-    <Routes>
-      <Route path="/" element={<Homepage />} />
-      <Route
-        path="*"
-        element={
-          <main style={{ minHeight: '100vh', display: 'grid', placeItems: 'center' }}>
-            <div style={{ textAlign: 'center' }}>
-              <h1>Page not found</h1>
-              <Link to="/" style={{ display: 'inline-block', marginTop: '1rem', color: '#d93492' }}>
-                Return home
-              </Link>
-            </div>
-          </main>
-        }
-      />
-    </Routes>
+    <>
+    <Homepage />
+
+    
+    </>
   )
 }
 
