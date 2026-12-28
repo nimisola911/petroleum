@@ -1,8 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
 
 .hero-page {
-  width:100%;
-  min-height: 516px;
+  width: 100%;
+  min-height: 100vh;
   margin: 0 auto;
   overflow: hidden;
   background: #ffffff;
@@ -118,11 +118,11 @@
   min-height: 140px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  align-items: center;
+  grid-template-columns: repeat(7, minmax(0, 150px));
+  justify-content: center;
   gap: 28px;
   padding: 0 20px;
-  background: #ffffff;
+  background: #d9d9d9;
 }
 
 .hero-page .brand-logo {
@@ -176,7 +176,9 @@
   height: 44px;
   display: block;
   margin: auto;
+  background-color: #d9d9d9;
   object-fit: contain;
+
 }
 
 .hero-page .newsroom {
@@ -320,7 +322,7 @@
   }
 
   .hero-page .brand-strip {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(120px, 150px));
     gap: 22px 10px;
     padding: 24px 10px;
   }
@@ -335,12 +337,6 @@
 }
 
 @media (max-width: 420px) {
-  .hero-page .global-brands,
-  .hero-page .brand-strip,
-  .hero-page .newsroom {
-    width: calc(100% - 28px);
-  }
-
   .hero-page .brands-copy {
     min-height: 0;
     padding: 40px 24px;
@@ -378,5 +374,34 @@
 
   .hero-page .news-cards {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-page .brands-copy,
+  .hero-page .newsroom {
+    padding-inline: 16px;
+  }
+
+  .hero-page .brand-strip {
+    gap: 18px 8px;
+  }
+
+  .hero-page .newsroom-heading h2,
+  .hero-page .brands-copy h1 {
+    font-size: 30px;
+  }
+
+  .hero-page .brand-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 20px 12px;
+  }
+
+  .hero-page .news-card img {
+    height: 190px;
+  }
+
+  .hero-page .news-card-body {
+    padding: 16px 14px 18px;
   }
 }

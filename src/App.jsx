@@ -1,5 +1,5 @@
 
-import { Routes, Route } from 'react-router-dom'
+// import { Routes, Route } from 'react-router-dom'
 
 import Homepage from './assets/homepage/homepage'
 import Page from './assets/page/page'

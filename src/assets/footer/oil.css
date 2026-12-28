@@ -149,6 +149,10 @@
   font-size: 13px;
 }
 
+.view-all:hover {
+  color: #000000;
+}
+
 .topic-list {
   display: grid;
   gap: 16px;
@@ -185,7 +189,7 @@
 
 .topic.active {
   background: var(--accent);
-  color: #fff;
+  color: black;
 }
 
 .topic-icon {
@@ -259,6 +263,41 @@
 
   .featured-image {
     aspect-ratio: 16 / 10;
+  }
+}
+
+@media (max-width: 360px) {
+  .news-board {
+    padding: 28px 16px 36px;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .featured-card {
+    margin-top: 28px;
+  }
+
+  .featured-content {
+    padding: 20px 16px 24px;
+  }
+
+  .article-title {
+    font-size: 20px;
+  }
+
+  .article-summary {
+    font-size: 14px;
+  }
+
+  .topic {
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .topic-name {
+    font-size: 15px;
   }
 }
 

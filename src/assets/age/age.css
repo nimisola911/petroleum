@@ -264,3 +264,43 @@
     align-items: flex-start;
   }
 }
+
+@media (max-width: 360px) {
+  .connect-banner,
+  .oil-footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .connect-copy h1 {
+    font-size: 20px;
+  }
+
+  .footer-nav {
+    gap: 12px 16px;
+  }
+
+  .newsletter-form {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .newsletter-form input,
+  .newsletter-form button {
+    min-height: 42px;
+    border-radius: 3px;
+  }
+
+  .newsletter-form input {
+    border-right: 1px solid #45404a;
+  }
+
+  .newsletter-form button {
+    margin-top: 8px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 18px;
+  }
+}

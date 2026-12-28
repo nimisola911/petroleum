@@ -1,12 +1,13 @@
 import { useState } from 'react'
 import './hero.css'
 import asterOneImage from './1a7740d22dcf59346eccba4408fd88a54be8cb12 (1).png'
-import asterTwoImage from './1a7740d22dcf59346eccba4408fd88a54be8cb12.png'
+// import asterTwoImage from './1a7740d22dcf59346eccba4408fd88a54be8cb12.png'
 import coworksOneImage from './Object (3).png'
 import todayImage from './c34d8151370d7761956289352c5ba0de27c3c082.png'
-import logoTwoImage from './Logo 2.png'
+// import logoTwoImage from './Logo 2.png'
 import coworksTwoImage from './Object (2).png'
 import makeLessImage from './Object (1).png'
+import renameOneImage from './rename1.png'
 
 const newsCards = [
   {
@@ -33,12 +34,12 @@ const newsCards = [
 
 const brandNames = [
   { image: asterOneImage, alt: 'Aster' },
-  // {image:objectaker,ait:'Object'}
-  { image: asterTwoImage, alt: 'Aster' },
+  { image: renameOneImage, alt: 'Rename' },
+  // { image: asterTwoImage, alt: 'Aster' },
   { image: coworksOneImage, alt: 'Coworks' },
   { image: todayImage, alt: 'Today' },
-  { image: logoTwoImage, alt: 'Partner' },
-  { image: coworksTwoImage, alt: 'Coworks' },
+  // { image: logoTwoImage, alt: 'Partner' },
+  // { image: coworksTwoImage, alt: 'Coworks' },
   { image: makeLessImage, alt: 'MakeLess' },
 ]
 
